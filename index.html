@@ -657,7 +657,7 @@ h1.display{margin-bottom:clamp(22px,3.4vh,34px)}
 .ticker-track{
   display:flex;
   width:max-content;
-  animation:slide 34s linear infinite;
+  animation:slide 28s linear infinite;
 }
 .ticker-track > span{
   display:flex;
@@ -680,7 +680,9 @@ h1.display{margin-bottom:clamp(22px,3.4vh,34px)}
   background:var(--accent);
   flex:none;
 }
-@keyframes slide{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+/* the list is repeated four times and moves by one copy, so the other three
+   always cover the screen: no blank gap up to about 3600px wide */
+@keyframes slide{from{transform:translate3d(0,0,0)}to{transform:translate3d(-25%,0,0)}}
 .ticker:hover .ticker-track{animation-play-state:paused}
 
 /* ============================================================
@@ -1351,14 +1353,24 @@ footer{
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track">
     <span>
-      <em>Joining WellStat · January 2027</em><b></b>
       <em>Muadzam Shah · UTC+8</em><b></b>
       <em>EN · BM · ID</em><b></b>
       <em>Sprint planning · PRDs · Roadmaps</em><b></b>
       <em>Sincerity, Excellence, Accountability</em><b></b>
     </span>
     <span>
-      <em>Joining WellStat · January 2027</em><b></b>
+      <em>Muadzam Shah · UTC+8</em><b></b>
+      <em>EN · BM · ID</em><b></b>
+      <em>Sprint planning · PRDs · Roadmaps</em><b></b>
+      <em>Sincerity, Excellence, Accountability</em><b></b>
+    </span>
+    <span>
+      <em>Muadzam Shah · UTC+8</em><b></b>
+      <em>EN · BM · ID</em><b></b>
+      <em>Sprint planning · PRDs · Roadmaps</em><b></b>
+      <em>Sincerity, Excellence, Accountability</em><b></b>
+    </span>
+    <span>
       <em>Muadzam Shah · UTC+8</em><b></b>
       <em>EN · BM · ID</em><b></b>
       <em>Sprint planning · PRDs · Roadmaps</em><b></b>
